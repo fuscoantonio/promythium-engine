@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title">
+  <title id="title">Promythium Engine</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a8971"/>
+      <stop offset="55%" stop-color="#18473b"/>
+      <stop offset="100%" stop-color="#0d2a23"/>
+    </linearGradient>
+    <radialGradient id="key" cx="40%" cy="30%" r="76%">
+      <stop offset="0%" stop-color="#fff2cd"/>
+      <stop offset="42%" stop-color="#f2c461"/>
+      <stop offset="100%" stop-color="#b8701f"/>
+    </radialGradient>
+  </defs>
+  <path d="M 32 5
+           C 47 5, 58 16, 58 29
+           C 58 43, 47 53, 33 53
+           C 26 53, 19 56, 14 59
+           C 12 60, 10 59, 10 57
+           C 11 52, 12 48, 14 45
+           C 9 40, 6 35, 6 29
+           C 6 16, 17 5, 32 5 Z"
+        fill="url(#bg)"/>
+  <ellipse cx="32" cy="29" rx="16" ry="14" fill="#081c17"/>
+  <path fill="url(#key)" fill-rule="evenodd" d="
+    M 30 18 L 34 18 L 35 20.5
+    C 36 20.8, 37 21.2, 38 21.7
+    L 40.3 20.5 L 43 23.2 L 41.8 25.5
+    C 42.3 26.5, 42.7 27.5, 43 28.5
+    L 45.5 29.5 L 45.5 33.5 L 43 34.5
+    C 42.7 35.5, 42.3 36.5, 41.8 37.5
+    L 43 39.8 L 40.3 42.5 L 38 41.3
+    C 37 41.8, 36 42.2, 35 42.5
+    L 34 45 L 30 45 L 29 42.5
+    C 28 42.2, 27 41.8, 26 41.3
+    L 23.7 42.5 L 21 39.8 L 22.2 37.5
+    C 21.7 36.5, 21.3 35.5, 21 34.5
+    L 18.5 33.5 L 18.5 29.5 L 21 28.5
+    C 21.3 27.5, 21.7 26.5, 22.2 25.5
+    L 21 23.2 L 23.7 20.5 L 26 21.7
+    C 27 21.2, 28 20.8, 29 20.5 Z
+    M 32 25
+    C 33 28, 35.5 30.5, 38.5 31.5
+    C 35.5 32.5, 33 35, 32 38
+    C 31 35, 28.5 32.5, 25.5 31.5
+    C 28.5 30.5, 31 28, 32 25 Z" transform="translate(0,-2.5)"/>
+</svg>

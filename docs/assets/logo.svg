@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">Promythium Engine</title>
+  <defs>
+    <!-- Exact same cypress emerald palette as Promythium -->
+    <linearGradient id="outer-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b6f5c"/>
+      <stop offset="55%" stop-color="#18473b"/>
+      <stop offset="100%" stop-color="#0d2a23"/>
+    </linearGradient>
+    <linearGradient id="upper-petal" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#3a8971"/>
+      <stop offset="55%" stop-color="#215a4a"/>
+      <stop offset="100%" stop-color="#12362d"/>
+    </linearGradient>
+    <linearGradient id="lower-fold" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#24604f"/>
+      <stop offset="60%" stop-color="#153e34"/>
+      <stop offset="100%" stop-color="#0c241e"/>
+    </linearGradient>
+    <radialGradient id="hollow" cx="48%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#081c17"/>
+      <stop offset="72%" stop-color="#0f2d25"/>
+      <stop offset="100%" stop-color="#1c4a3e"/>
+    </radialGradient>
+    <!-- Exact same brass amber palette as Promythium -->
+    <radialGradient id="brass" cx="42%" cy="32%" r="74%">
+      <stop offset="0%" stop-color="#fff0c8"/>
+      <stop offset="35%" stop-color="#f2c461"/>
+      <stop offset="75%" stop-color="#d48c28"/>
+      <stop offset="100%" stop-color="#a15d1a"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7bc4a9" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#e3d2a4" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#489278" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="mark-clip">
+      <path d="M 256 64
+               C 362 64, 444 140, 444 238
+               C 444 334, 366 408, 266 410
+               C 210 412, 162 430, 128 456
+               C 114 466, 98 458, 100 442
+               C 104 404, 114 374, 128 352
+               C 86 320, 68 282, 68 238
+               C 68 140, 150 64, 256 64 Z"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#mark-clip)">
+    <rect x="40" y="40" width="432" height="440" fill="url(#outer-base)"/>
+    <path d="M 54 128
+             C 146 44, 302 44, 408 134
+             C 308 106, 200 132, 126 226
+             C 82 204, 58 168, 54 128 Z"
+          fill="url(#upper-petal)"/>
+    <path d="M 358 84
+             C 438 142, 466 242, 426 332
+             C 390 414, 294 454, 186 462
+             C 248 416, 308 356, 336 276
+             C 362 202, 368 136, 358 84 Z"
+          fill="url(#lower-fold)"/>
+    <path d="M 64 294
+             C 116 346, 184 372, 266 372
+             C 214 398, 158 430, 108 468
+             L 64 468 Z"
+          fill="#0a231c" opacity="0.72"/>
+  </g>
+
+  <ellipse cx="256" cy="238" rx="116" ry="102" fill="url(#hollow)"/>
+
+  <path d="M 148 220
+           C 162 168, 206 136, 256 136
+           C 306 136, 350 168, 364 220"
+        fill="none" stroke="url(#rim)" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Engine variation: 8-tooth rounded brass gear with the core diamond key cut out -->
+  <path fill="url(#brass)" fill-rule="evenodd" d="
+    M 244 158 L 268 158 L 274 176
+    C 282 178, 289 181, 296 185
+    L 312 176 L 328 192 L 319 208
+    C 323 215, 326 222, 328 230
+    L 346 236 L 346 260 L 328 266
+    C 326 274, 323 281, 319 288
+    L 328 304 L 312 320 L 296 311
+    C 289 315, 282 318, 274 320
+    L 268 338 L 244 338 L 238 320
+    C 230 318, 223 315, 216 311
+    L 200 320 L 184 304 L 193 288
+    C 189 281, 186 274, 184 266
+    L 166 260 L 166 236 L 184 230
+    C 186 222, 189 215, 193 208
+    L 184 192 L 200 176 L 216 185
+    C 223 181, 230 178, 238 176 Z
+    M 256 206
+    C 262 226, 278 242, 298 248
+    C 278 254, 262 270, 256 290
+    C 250 270, 234 254, 214 248
+    C 234 242, 250 226, 256 206 Z" transform="translate(0,-10)"/>
+</svg>
