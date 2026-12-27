@@ -1,0 +1,16 @@
+# Transcription only. faster-whisper runs on CTranslate2, not torch, so a
+# transcribe-only install avoids the torch stack entirely.
+
+-r core.txt
+
+faster-whisper==1.2.1
+# faster-whisper asks for any PyAV, but its `decode_audio` passes
+# `metadata_errors`, which PyAV 19 removed. Pinned here because lock.txt is
+# never installed.
+av==18.0.0
+ctranslate2==4.8.1
+
+# vad_filter needs this. CPU build ONLY: onnxruntime and onnxruntime-gpu share
+# the `onnxruntime` namespace, so uninstalling one breaks the other while pip
+# still reports it present. Never have both.
+onnxruntime==1.28.0

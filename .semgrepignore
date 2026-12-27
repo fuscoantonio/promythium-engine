@@ -1,0 +1,5 @@
+# Semgrep's built-in default ignore list skips tests/; a committed file
+# replaces that default, which is the only reason this file exists.
+venv/
+data/
+.tools/

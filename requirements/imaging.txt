@@ -1,0 +1,10 @@
+# Reading and writing image files, with no model behind it, so a host can
+# import detect_faces without the cu128 stack in vision.txt.
+# Same opencv release as vision.txt; a host installs one or the other, never both.
+
+-r core.txt
+-r documents.txt
+
+opencv-python-headless==4.14.0.94
+
+pillow==13.0.0

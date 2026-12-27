@@ -1,0 +1,21 @@
+# Only what is heavy and rebuildable, or secret: anything else reaches the image.
+
+.git
+.github
+
+data/
+venv/
+.tools/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# never in a layer
+.env
+cookies.txt
+
+# nothing an image runs
+tests/
+.claude/
+.vscode/

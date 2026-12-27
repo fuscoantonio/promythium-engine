@@ -1,0 +1,6 @@
+# No GPU, no ML, no torch.
+# Install with `./venv/bin/python -m pip`, not `./venv/bin/pip` (requirements/README.md).
+
+pyyaml==6.0.3
+numpy==2.5.1
+scipy==1.18.0

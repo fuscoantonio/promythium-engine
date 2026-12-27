@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promythium-engine"
+version = "0.1.7"
+description = "The extraction engine: media in, plain data out."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+# Dependencies live in requirements/, layered by capability.
+
+[tool.setuptools.packages.find]
+include = ["promythium_engine*"]

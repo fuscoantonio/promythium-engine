@@ -1,0 +1,4 @@
+# Reading PDFs: page counts, page pictures, the text layer with its boxes.
+# The version doctr itself pulls into vision.txt, so the two never disagree.
+
+pypdfium2==5.12.1
