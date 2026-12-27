@@ -28,8 +28,7 @@ def close(name, got, want, tol=1e-6):
 
 
 # faster-whisper takes any `av`, and PyAV 19 dropped the `metadata_errors` its
-# decode_audio passes. The build never reads lock.txt, so the pin has to live
-# in a file engine.txt pulls in, and agree with the lock.
+# decode_audio passes, so the pin has to live in a file engine.txt pulls in.
 def _reqs(name, seen=None):
     seen = seen if seen is not None else set()
     out = {}
@@ -48,15 +47,13 @@ def _reqs(name, seen=None):
 
 
 _engine_pins = _reqs("engine.txt")
-_lock_pins = _reqs("lock.txt")
-check("engine image: av is pinned where the build installs it, to the version lock.txt records",
-      (_engine_pins.get("av"), _engine_pins.get("av") == _lock_pins.get("av")), ("18.0.0", True))
+check("engine image: av is pinned where the build installs it",
+      _engine_pins.get("av"), "18.0.0")
 
 # doctr pulls pypdfium2 in on its own; the pages and text capabilities must run
-# on the same version, so the image pins what the lock records.
-check("engine image: pypdfium2 is pinned where the build installs it, to the version lock.txt records",
-      (_engine_pins.get("pypdfium2"), _engine_pins.get("pypdfium2") == _lock_pins.get("pypdfium2")),
-      ("5.12.1", True))
+# on the same version, so the image pins it.
+check("engine image: pypdfium2 is pinned where the build installs it",
+      _engine_pins.get("pypdfium2"), "5.12.1")
 
 
 print(f"\n{PASS} passed, {FAIL} failed")

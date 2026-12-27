@@ -5,8 +5,7 @@
 
 faster-whisper==1.2.1
 # faster-whisper asks for any PyAV, but its `decode_audio` passes
-# `metadata_errors`, which PyAV 19 removed. Pinned here because lock.txt is
-# never installed.
+# `metadata_errors`, which PyAV 19 removed.
 av==18.0.0
 ctranslate2==4.8.1
 

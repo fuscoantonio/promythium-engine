@@ -13,7 +13,6 @@ In layers, so an engine that only transcribes does not install PyTorch.
 | `web.txt` | the HTTP server | no |
 | `engine.txt` | all of the above. `torch-gpu.txt` still goes first, from its own index | yes |
 | `imaging.txt` | pictures without PyTorch, for the tests | no |
-| `lock.txt` | every package of one measured environment, exact | yes |
 
 `analysis` and the other language-model calls need no layer: they speak HTTP.
 
