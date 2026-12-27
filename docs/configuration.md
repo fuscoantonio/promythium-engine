@@ -42,6 +42,7 @@ The ones a deployment changes. The rest are tuning, explained beside each in
 | `transcription.language` | `en` | |
 | `transcription.device`, `transcription.compute_type` | `auto`, `float16` | **on a CPU set `compute_type: int8`**: `float16` needs a GPU |
 | `diarization.pipeline`, `diarization.embedder` | pyannote 3.1, ECAPA | |
+| `diarization.clustering_threshold` | the pipeline's own (0.70) | how far apart two voices are before they are two people. When an old recording comes back as one or two voices, try `0.55` |
 | `diarization.hf_token_env` | `HF_TOKEN` | the variable the token is read from |
 | `keyframes.interval_s`, `keyframes.max_height` | `5`, `1080` | |
 | `face_tracking.sample_fps`, `face_tracking.keep_crops` | `1`, `4` | |
