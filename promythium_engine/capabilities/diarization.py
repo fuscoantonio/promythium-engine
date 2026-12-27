@@ -66,6 +66,10 @@ class PyannoteDiarizer:
                 raise RuntimeError(
                     f"{c.pipeline} returned None -- accept the model terms on "
                     f"HuggingFace and check the token")
+            if c.clustering_threshold is not None:
+                tuned = pipe.parameters(instantiated=True)
+                tuned["clustering"]["threshold"] = float(c.clustering_threshold)
+                pipe.instantiate(tuned)
             try:
                 import torch
                 if c.device:
