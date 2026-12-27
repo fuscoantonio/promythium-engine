@@ -1,4 +1,8 @@
-# promythium-engine
+<p align="center">
+  <img src="docs/assets/logo.svg" alt="promythium-engine logo" width="120">
+</p>
+
+<h1 align="center">promythium-engine</h1>
 
 Media in, plain data out. The engine takes a video, a sound file, a document or
 a picture and returns what is in it: a word-timed transcript, who spoke when,
