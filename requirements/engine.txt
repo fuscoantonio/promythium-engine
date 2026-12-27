@@ -1,0 +1,13 @@
+# Every capability plus the HTTP server: the standalone-engine install.
+#
+# Install torch-gpu.txt FIRST, from the cu128 index, or pip resolves a torch
+# that installs cleanly and dies at runtime on a Blackwell card:
+#   python -m pip install -r requirements/torch-gpu.txt \
+#     --index-url https://download.pytorch.org/whl/cu128
+#
+# System dependencies: ffmpeg and ffprobe.
+
+-r transcribe.txt
+-r audio-ml.txt
+-r vision.txt
+-r web.txt

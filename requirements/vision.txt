@@ -1,0 +1,29 @@
+# Vision: face detection and identity, visual search, on-screen text.
+#
+# Everything here is torch-native on purpose: onnxruntime-gpu wheels contain no
+# sm_120 kernels and silently fall back to CPU while returning correct results,
+# so anything onnxruntime- or Paddle-backed is out.
+
+-r core.txt
+-r torch-gpu.txt
+-r documents.txt
+
+# torchvision MUST come from the cu128 index and match torch: 0.26 pairs with
+# torch 2.11, and pip left alone takes a PyPI build for a newer torch.
+torchvision==0.26.0+cu128
+
+# RetinaFace detection + 5 landmarks. fp16=True is broken upstream (casts
+# input to half, leaves weights float): run fp32.
+batch-face==1.5.4
+opencv-python==4.14.0.94        # doctr requires <5.0.0; installing it downgrades this
+
+# Face embeddings: ArcFace-trained ViT through timm, so no vendored model code
+# and no trust_remote_code. Input must be landmark-aligned (faces.py).
+timm==1.0.28
+
+# Do not add facenet-pytorch: it pins torch<2.3.0 and would downgrade torch.
+
+# Visual search: SigLIP2 via transformers, which core.txt already pulls.
+
+# On-screen text.
+python-doctr==1.0.1

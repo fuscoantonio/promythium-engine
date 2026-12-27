@@ -1,0 +1,13 @@
+# The torch stack. INSTALL THIS FIRST, before any other layer that needs it.
+#
+# Blackwell (sm_120) requires CUDA 12.8+ wheels. Older torch wheels install
+# cleanly and fail at runtime with "no kernel image is available", so the
+# index URL is not optional and the versions are pinned exactly:
+#   ./venv/bin/python -m pip install -r requirements/torch-gpu.txt \
+#     --index-url https://download.pytorch.org/whl/cu128
+#
+# Do NOT add onnxruntime-gpu: its wheels ship no sm_120 kernels and silently
+# fall back to CPU.
+
+torch==2.11.0+cu128
+torchaudio==2.11.0+cu128

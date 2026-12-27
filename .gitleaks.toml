@@ -1,0 +1,12 @@
+# Allowlists only gitignored build output and dependency trees, which carry
+# generated strings shaped like keys. useDefault keeps every rule.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "generated output and dependency trees, all gitignored"
+paths = [
+  '''^\.tools/''',
+  '''^venv/''',
+  '''^data/''',
+]
