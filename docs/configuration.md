@@ -46,8 +46,10 @@ The ones a deployment changes. The rest are tuning, explained beside each in
 | `diarization.hf_token_env` | `HF_TOKEN` | the variable the token is read from |
 | `keyframes.interval_s`, `keyframes.max_height` | `5`, `1080` | |
 | `face_tracking.sample_fps`, `face_tracking.keep_crops` | `1`, `4` | |
+| `face_tracking.network` | `mobilenet` | the RetinaFace backbone that finds faces: `mobilenet` or `resnet50` |
 | `face_embedding.model` | an ArcFace ViT | see its terms below |
 | `visual.model` | `google/siglip2-base-patch16-224` | |
+| `ocr.det_arch`, `ocr.reco_arch` | `fast_base`, `crnn_vgg16_bn` | any docTR detection and recognition models |
 | `ocr.every_n` | `2` | read every Nth keyframe; `1` reads all, at the cost |
 | `documents.max_height`, `documents.ocr` | `2200`, `true` | the height of a rendered page; whether scanned pages are read |
 | `text.model` | `sentence-transformers/all-MiniLM-L6-v2` | the text encoder. A caller can name another per call |

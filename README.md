@@ -72,8 +72,9 @@ PyTorch goes first, from its own index: left to itself, pip picks a build that
 installs cleanly and then finds no kernel for the card. To install only some
 capabilities, see [requirements](requirements/README.md).
 
-Models are downloaded from Hugging Face the first time a capability runs.
-**Diarization's are gated**: accept the terms of
+Every capability has a default model, and [a setting](docs/configuration.md#settings)
+to use another. Models are downloaded the first time a capability runs.
+**The default ones for diarization are gated**: accept the terms of
 [speaker-diarization-3.1](https://huggingface.co/pyannote/speaker-diarization-3.1)
 and [segmentation-3.0](https://huggingface.co/pyannote/segmentation-3.0) on your
 account, then set `HF_TOKEN`. Each model has its own license, not this
