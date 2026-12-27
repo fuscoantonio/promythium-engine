@@ -181,6 +181,14 @@ class _DiarizeOutput:
 
 
 class _Pipe:
+    def parameters(self, instantiated=False):
+        return {"segmentation": {"min_duration_off": 0.0},
+                "clustering": {"method": "centroid", "threshold": 0.7}} if instantiated else {}
+
+    def instantiate(self, params):
+        RECORDED["pyannote_params"] = params
+        return self
+
     def __call__(self, payload):
         RECORDED["pyannote_call"] = {
             "keys": sorted(payload), "sr": payload["sample_rate"],
@@ -418,6 +426,13 @@ check("pyannote 4.x gets token=, and the model terms error stays possible",
       RECORDED["pyannote_init"], ("pyannote/speaker-diarization-3.1", ["token"]))
 check("the decode guard crosses into the engine",
       RECORDED["load_f32"], ("/media/ep.opus", _SR, 3_000_000_000))
+check("the pipeline's own voice threshold is left alone unless one is set",
+      "pyannote_params" in RECORDED, False)
+diarization_mod.PyannoteDiarizer(EngineConfig.from_mapping(
+    {"diarization": {"hf_token": "t", "clustering_threshold": 0.55}}).diarization)._pipeline()
+check("a voice threshold replaces the pipeline's, and nothing else of its tuning",
+      RECORDED["pyannote_params"], {"segmentation": {"min_duration_off": 0.0},
+                                    "clustering": {"method": "centroid", "threshold": 0.55}})
 check("pyannote receives a waveform dict, never a path (torchcodec detour)",
       RECORDED["pyannote_call"],
       {"keys": ["sample_rate", "waveform"], "sr": _SR,

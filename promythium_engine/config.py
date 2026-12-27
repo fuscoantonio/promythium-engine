@@ -37,6 +37,10 @@ class TranscriptionConfig:
 class DiarizationConfig:
     pipeline: str = "pyannote/speaker-diarization-3.1"
     embedder: str = "speechbrain/spkrec-ecapa-voxceleb"
+    # How far apart two voices are before they are two people; None is the
+    # pipeline's own. Lower finds more people: an old recording's narrow sound
+    # brings different voices close.
+    clustering_threshold: float | None = None
     # Resolved lazily at model build, token first: a transcription-only
     # process must not fail on a missing diarization credential.
     hf_token: str | None = None
