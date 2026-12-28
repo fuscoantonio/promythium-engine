@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/logo.svg" alt="promythium-engine logo" width="120">
+  <img src="docs/assets/logo.svg" alt="promythium-engine logo" width="140">
 </p>
 
 <h1 align="center">promythium-engine</h1>
