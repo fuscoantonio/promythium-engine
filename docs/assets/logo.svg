@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
   <title id="title">Promythium Engine</title>
   <defs>
-    <!-- Exact same cypress emerald palette as Promythium -->
+    <!-- Cypress emerald layered outer mark -->
     <linearGradient id="outer-base" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#2b6f5c"/>
       <stop offset="55%" stop-color="#18473b"/>
@@ -22,13 +22,18 @@
       <stop offset="72%" stop-color="#0f2d25"/>
       <stop offset="100%" stop-color="#1c4a3e"/>
     </radialGradient>
-    <!-- Exact same brass amber palette as Promythium -->
-    <radialGradient id="brass" cx="42%" cy="32%" r="74%">
+    <radialGradient id="brass" cx="40%" cy="32%" r="74%">
       <stop offset="0%" stop-color="#fff0c8"/>
-      <stop offset="35%" stop-color="#f2c461"/>
-      <stop offset="75%" stop-color="#d48c28"/>
+      <stop offset="36%" stop-color="#f2c461"/>
+      <stop offset="76%" stop-color="#d48c28"/>
       <stop offset="100%" stop-color="#a15d1a"/>
     </radialGradient>
+    <linearGradient id="brass-lin" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fff0c8"/>
+      <stop offset="36%" stop-color="#f2c461"/>
+      <stop offset="76%" stop-color="#d48c28"/>
+      <stop offset="100%" stop-color="#a15d1a"/>
+    </linearGradient>
     <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#7bc4a9" stop-opacity="0.72"/>
       <stop offset="55%" stop-color="#e3d2a4" stop-opacity="0.5"/>
@@ -38,10 +43,10 @@
       <path d="M 256 64
                C 362 64, 444 140, 444 238
                C 444 334, 366 408, 266 410
-               C 210 412, 162 430, 128 456
-               C 114 466, 98 458, 100 442
-               C 104 404, 114 374, 128 352
-               C 86 320, 68 282, 68 238
+               C 212 411, 166 426, 130 452
+               C 116 462, 101 454, 103 438
+               C 108 400, 118 370, 136 346
+               C 96 318, 68 282, 68 238
                C 68 140, 150 64, 256 64 Z"/>
     </clipPath>
   </defs>
@@ -59,11 +64,11 @@
              C 248 416, 308 356, 336 276
              C 362 202, 368 136, 358 84 Z"
           fill="url(#lower-fold)"/>
-    <path d="M 64 294
-             C 116 346, 184 372, 266 372
-             C 214 398, 158 430, 108 468
-             L 64 468 Z"
-          fill="#0a231c" opacity="0.72"/>
+    <path d="M 58 318
+             C 120 356, 194 374, 274 374
+             C 220 404, 158 434, 104 468
+             L 58 468 Z"
+          fill="#0a231c" opacity="0.52"/>
   </g>
 
   <ellipse cx="256" cy="238" rx="116" ry="102" fill="url(#hollow)"/>
@@ -73,27 +78,5 @@
            C 306 136, 350 168, 364 220"
         fill="none" stroke="url(#rim)" stroke-width="4.5" stroke-linecap="round"/>
 
-  <!-- Engine variation: 8-tooth rounded brass gear with the core diamond key cut out -->
-  <path fill="url(#brass)" fill-rule="evenodd" d="
-    M 244 158 L 268 158 L 274 176
-    C 282 178, 289 181, 296 185
-    L 312 176 L 328 192 L 319 208
-    C 323 215, 326 222, 328 230
-    L 346 236 L 346 260 L 328 266
-    C 326 274, 323 281, 319 288
-    L 328 304 L 312 320 L 296 311
-    C 289 315, 282 318, 274 320
-    L 268 338 L 244 338 L 238 320
-    C 230 318, 223 315, 216 311
-    L 200 320 L 184 304 L 193 288
-    C 189 281, 186 274, 184 266
-    L 166 260 L 166 236 L 184 230
-    C 186 222, 189 215, 193 208
-    L 184 192 L 200 176 L 216 185
-    C 223 181, 230 178, 238 176 Z
-    M 256 206
-    C 262 226, 278 242, 298 248
-    C 278 254, 262 270, 256 290
-    C 250 270, 234 254, 214 248
-    C 234 242, 250 226, 256 206 Z" transform="translate(0,-10)"/>
+  <path fill="url(#brass)" fill-rule="evenodd" d="M 242.83 170.27 L 243.75 150.86 L 268.25 150.86 L 269.17 170.27 L 294.58 180.80 L 308.96 167.72 L 326.28 185.04 L 313.20 199.42 L 323.73 224.83 L 343.14 225.75 L 343.14 250.25 L 323.73 251.17 L 313.20 276.58 L 326.28 290.96 L 308.96 308.28 L 294.58 295.20 L 269.17 305.73 L 268.25 325.14 L 243.75 325.14 L 242.83 305.73 L 217.42 295.20 L 203.04 308.28 L 185.72 290.96 L 198.80 276.58 L 188.27 251.17 L 168.86 250.25 L 168.86 225.75 L 188.27 224.83 L 198.80 199.42 L 185.72 185.04 L 203.04 167.72 L 217.42 180.80 Z M 256 202 L 290 238 L 256 274 L 222 238 Z"/>
 </svg>
