@@ -404,6 +404,9 @@ class Engine:
             raise ValueError("pages are written as files; pass a scratch "
                              "directory or drop pages")
 
+        if scratch is not None:
+            Path(scratch).mkdir(parents=True, exist_ok=True)
+
         plan: list[str] = []
 
         def add(name: str):

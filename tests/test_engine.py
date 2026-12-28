@@ -3055,6 +3055,10 @@ with tempfile.TemporaryDirectory() as tmp:
            [(pg.n, pg.width, pg.height, pg.ocr) for pg in d.pages], "+" in d.model),
           (["000001.jpg"], tmp / "imgtext" / "pages", [("scanned words\nmore of them", 1), ("after a gap", 1)],
            [(1, 200.0, 300.0, True)], True))
+    r = Engine(overrides={"ocr_reader": _LinesFake()}).extract(
+        str(wide), capabilities=("document_text",), scratch=tmp / "jobs" / "textonly")
+    check("a picture's text asked for alone, in a scratch directory nobody made yet",
+          (len(r.document_text.passages) if r.document_text else None, dict(r.errors)), (2, {}))
     off = Engine(EngineConfig.from_mapping({"documents": {"ocr": False}}),
                  overrides={"ocr_reader": _LinesFake()}).extract(str(wide), capabilities=("document_text",)).document_text
     check("with OCR off a picture has no passages, and says nothing read it", (off.passages, off.model), ((), "none"))
